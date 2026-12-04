@@ -68,3 +68,4 @@ uv = "latest"
 
 "pipx:sqlfluff" = { version = "latest", uvx = false }
 "pipx:yamllint" = { version = "latest", uvx = false }
+terraform = "latest"

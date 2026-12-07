@@ -30,11 +30,15 @@ slsa = false
 # https://mise.jdx.dev/dev-tools/backends/pipx.html
 # https://mise.jdx.dev/registry.html
 [tools]
+claude = "latest"
+codex = "latest"
 go = "latest"
 node = "latest"
 npm = "latest"
+opencode = "latest"
 pipx = "latest"
 python = "latest"
+terraform = "latest"
 uv = "latest"
 
 "github:dprint/dprint" = "latest"
@@ -68,4 +72,3 @@ uv = "latest"
 
 "pipx:sqlfluff" = { version = "latest", uvx = false }
 "pipx:yamllint" = { version = "latest", uvx = false }
-terraform = "latest"

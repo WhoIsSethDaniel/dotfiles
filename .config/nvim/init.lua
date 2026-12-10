@@ -210,7 +210,7 @@ vim.opt.shortmess:append 'IcsSWCqF'
 
 -- use the patience algorithm when diffing; perhaps also try 'histogram';
 -- default algorithm is myers
-vim.opt.diffopt:append { 'algorithm:patience', 'linematch:60', 'vertical' }
+vim.opt.diffopt:append 'algorithm:patience,linematch:60,vertical'
 
 -- unneeded with a statusline
 vim.o.showmode = false
